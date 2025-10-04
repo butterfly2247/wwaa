@@ -1,0 +1,22 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 10px;
+  display: flex;
+  justify-content: space-around;  /* répartit sans coller aux bords */
+  background: #29b954;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.nav-link:hover {
+  color: #ffcc00;
+}
